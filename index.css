@@ -360,6 +360,50 @@ p {
   }
 }
 
+@media screen and (max-width: 600px) {
+  :root {
+    --page-gutter: 16px;
+  }
+
+  .layout {
+    gap: 24px;
+    max-inline-size: none;
+    padding-block: 24px 32px;
+  }
+
+  .profile {
+    inline-size: 100%;
+  }
+
+  .profile,
+  .social-links {
+    gap: 0;
+  }
+
+  .headshot,
+  .social-link {
+    border-radius: 0;
+  }
+
+  .social-link {
+    min-block-size: 3.5rem;
+  }
+
+  .bio {
+    max-inline-size: none;
+  }
+
+  .theme-control:not([hidden]) {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  .theme-control select {
+    border-radius: 0;
+  }
+}
+
 @media (min-width: 45rem) {
   .layout {
     grid-template-columns: var(--portrait-width) minmax(0, 1fr);
